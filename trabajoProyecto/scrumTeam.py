@@ -8,3 +8,8 @@ integrantes = {
     'integrante5' : {'nombre': 'De la torre Leonor', 'cargo': 'Diseñador UX/UI'},
     'integrante6' : {'nombre': 'Campuzano Daniella', 'cargo': 'QA Tester'}
 }
+
+#recuerden trabajar en su rama cada uno las partes que han sido asignados 
+#La rama Master es solo para guiar al grupo 
+#la rama Plataforma es para el desarrollo del proyecto 
+#crear cada herramnienta en files para poder los monitoreos 
