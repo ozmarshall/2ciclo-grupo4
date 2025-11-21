@@ -13,3 +13,4 @@ integrantes = {
 #La rama Master es solo para guiar al grupo 
 #la rama Plataforma es para el desarrollo del proyecto 
 #crear cada herramnienta en files para poder los monitoreos 
+#rama integrante6 creado
