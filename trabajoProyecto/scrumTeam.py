@@ -6,7 +6,7 @@ integrantes = {
     'integrante3' : {'nombre': 'Vargas Luis', 'cargo': 'Product Owner'},
     'integrante4' : {'nombre': 'Zarate Ramses', 'cargo': 'Desarrollador Back'},
     'integrante5' : {'nombre': 'De la torre Leonor', 'cargo': 'Diseñador UX/UI'},
-    'integrante6' : {'nombre': 'Campuzano Daniella', 'cargo': 'QA Tester'}
+    'integrante6' : {'nombre': 'Campuzano Daniela', 'cargo': 'QA Tester'}
 }
 
 #recuerden trabajar en su rama cada uno las partes que han sido asignados 
